@@ -1,5 +1,19 @@
 # PALIONCORE | Research & product evidence
 
+## PALIONCORE in plain English
+
+**What are we building?**
+PALION is designed to keep your information, work and conversations connected across your devices.
+
+**Why is it different?**
+Instead of repeatedly copying and processing the same information, NATIVIUM aims to reuse what is already available and retrieve only what's missing.
+
+**What does that mean for you?**
+Imagine starting a task on your computer and continuing it on your phone, without having to rebuild your context or manage multiple copies of the same information.
+
+**Where are we today?**
+Promising virtual experiments, with real-device and product validation still to come.
+
 **Continuous Evolution over Continuous Replacement (CE > CR).**
 
 PALIONCORE Pty Ltd is developing PALION, a Personal Artificial Life Intelligence Operating Network. Our aim is to make information useful across authorised devices and workflows without unnecessary duplication, while preserving human control.
